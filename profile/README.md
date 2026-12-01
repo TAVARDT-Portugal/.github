@@ -73,6 +73,15 @@ Este repositório atua como o nó central de distribuição técnica e documenta
 * [Infraestrutura Operacional para Telegram](https://ag.tavardt.com/pt/super-intelligence/telegram/): Canais seguros de comunicação interna e bots de alerta operacional para incidentes em tempo real.
 * [Fluxos Conversacionais para Instagram DM](https://ag.tavardt.com/pt/super-intelligence/instagram-dm/): Receção estruturada de contactos, lógica de qualificação e agendamento direto de reuniões executivas.
 
+### Engenharia WordPress Corporativa e Blindagem
+* [Central de Engenharia WordPress](https://ag.tavardt.com/pt/wordpress/): Arquitetura completa de produção, implementação orientada à segurança e afinação de alta disponibilidade para plataformas WordPress.
+* [Blindagem de Segurança WordPress e Firewall WAF](https://ag.tavardt.com/pt/wordpress/blindagem-seguranca-waf/): Ocultação do IP de origem, desativação de XML-RPC, regras OWASP Core Rule Set e proteção zero-trust para wp-admin.
+* [Desenvolvimento WordPress à Medida e Gutenberg](https://ag.tavardt.com/pt/wordpress/desenvolvimento-sob-medida/): Arquitetura limpa em PHP 8.3+ e blocos nativos Gutenberg sem page builders pesados para Core Web Vitals acima de 95.
+* [Manutenção Mensal WordPress e Suporte 24/7](https://ag.tavardt.com/pt/wordpress/manutencao-mensal-suporte/): Atualizações isoladas em staging antes da produção, cópias de segurança diárias encriptadas fora do servidor e monitorização com SLA.
+* [Migração WordPress para Cloud e Servidores VPS](https://ag.tavardt.com/pt/wordpress/migracao-cloud-vps/): Migração zero-downtime para instâncias Cloud VPS NVMe com Redis Object Cache e continuidade integral de DNS e correio eletrónico.
+* [Otimização de Velocidade WordPress e LiteSpeed](https://ag.tavardt.com/pt/wordpress/otimizacao-velocidade-litespeed/): Configuração de OpenLiteSpeed/LiteSpeed Cache + ESI, QUIC/HTTP3, limpeza de base de dados e TTFB inferior a 200ms.
+* [Recuperação de Sites WordPress Hackeados](https://ag.tavardt.com/pt/wordpress/recuperacao-site-hackeado/): Isolamento forense imediato, verificação de hashes SHA-256 do Core/plugins, erradicação de backdoors e remoção de alertas no Google Search Console.
+
 ---
 
 ## 3. Ferramentas Proprietárias de Diagnóstico Técnico
